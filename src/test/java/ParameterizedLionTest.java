@@ -6,11 +6,11 @@ import org.junit.runners.Parameterized;
 import org.mockito.Mock;
 
 @RunWith(Parameterized.class)
-public class LionTestParameterized {
+public class ParameterizedLionTest {
     String sex;
     boolean hasMane;
 
-    public LionTestParameterized(String sex, boolean hasMane) {
+    public ParameterizedLionTest(String sex, boolean hasMane) {
         this.sex = sex;
         this.hasMane = hasMane;
     }
